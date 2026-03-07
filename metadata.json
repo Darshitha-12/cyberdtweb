@@ -1,0 +1,5 @@
+{
+  "name": "WhatsApp Clone",
+  "description": "A full-featured real-time messaging app with group chats, status updates, and media sharing.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
